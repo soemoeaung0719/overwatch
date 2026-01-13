@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "978988477158",
+    "project_id": "overwatch-67542",
+    "storage_bucket": "overwatch-67542.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:978988477158:android:97ac201f1d6f8cabcf6927",
+        "android_client_info": {
+          "package_name": "com.example.overwatch"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "978988477158-pr43tidm46j34l3uk02dtku1ohcj4m1v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.overwatch",
+            "certificate_hash": "3125c779bb502ca97438f114d9ec97be8b554a1c"
+          }
+        },
+        {
+          "client_id": "978988477158-42t5jlpfdmb3a447lh431hovoado9s22.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDQEeSRIYUCQYGRl7DqLSUTuywkAZKjjE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "978988477158-42t5jlpfdmb3a447lh431hovoado9s22.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "978988477158-p6lrrudns4d5ou0niqjl5ps301ml88gg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.overwatch"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
